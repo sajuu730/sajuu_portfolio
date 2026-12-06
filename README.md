@@ -36,6 +36,10 @@ Then visit http://localhost:8000.
 3. Select the `main` branch and `/(root)` folder, then save.
 4. Wait for the Pages deployment workflow to finish. The site URL will be shown in Settings → Pages.
 
+## Resume download verification
+
+Serve the site over HTTP using the local server above. Open `resume.html`, select Download Resume (PDF), and verify that the downloaded file matches the repository's `resume.pdf`. After replacing the PDF, repeat the check against the deployed Pages URL. Do not use browser print output as a substitute for the uploaded resume.
+
 ## Customization
 
 - Update the profile copy and links in `index.html`.
