@@ -47,3 +47,7 @@ Serve the site over HTTP using the local server above. Open `resume.html`, selec
 - Mobile navigation and footer year are handled in `script.js`.
 
 All featured repositories are independent portfolio demonstrations. Their README files document implementation scope and limitations.
+
+## Deployment smoke check
+
+After deployment, open the home page and each featured case study from the published site, check navigation on a narrow viewport, and verify the PDF download over HTTP. Check browser developer tools for missing assets or failed requests.
