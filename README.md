@@ -51,3 +51,5 @@ All featured repositories are independent portfolio demonstrations. Their README
 ## Deployment smoke check
 
 After deployment, open the home page and each featured case study from the published site, check navigation on a narrow viewport, and verify the PDF download over HTTP. Check browser developer tools for missing assets or failed requests.
+
+**Verification checklist:** Verify responsive navigation, keyboard focus, external project links and downloadable assets on the deployed site.
