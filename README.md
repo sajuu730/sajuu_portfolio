@@ -52,4 +52,4 @@ All featured repositories are independent portfolio demonstrations. Their README
 
 After deployment, open the home page and each featured case study from the published site, check navigation on a narrow viewport, and verify the PDF download over HTTP. Check browser developer tools for missing assets or failed requests.
 
-**Verification checklist:** Verify responsive navigation, keyboard focus, external project links and downloadable assets on the deployed site.
+**How to verify:** After publishing, use the résumé page’s download button and check the final URL and file type in the browser. Compare the downloaded bytes against the intended `resume.pdf` to catch stale or mismatched files even when the link returns HTTP 200.
